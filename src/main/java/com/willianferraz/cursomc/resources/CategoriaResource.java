@@ -1,6 +1,11 @@
 package com.willianferraz.cursomc.resources;
 
 import com.willianferraz.cursomc.domain.Categoria;
+import com.willianferraz.cursomc.repositories.CategoriaRepository;
+import com.willianferraz.cursomc.service.CategoriaService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.bind.annotation.RestController;
@@ -13,15 +18,12 @@ import java.util.List;
 
 public class CategoriaResource {
 
-    @RequestMapping(method = RequestMethod.GET)
-    public List<Categoria> listar(){
+    @Autowired
+    private CategoriaService service;
+    @RequestMapping(value= "/{id}", method = RequestMethod.GET)
+    public ResponseEntity<?> find(@PathVariable Integer id){
+        Categoria obj = service.buacar(id);
+        return ResponseEntity.ok().body(obj);
 
-        Categoria categoria = new Categoria(1, "Informatica");
-        Categoria categoria2 = new Categoria(2, "Escritorio");
-
-        List<Categoria> lista = new ArrayList<>();
-        lista.add(categoria);
-        lista.add(categoria2);
-        return lista;
     }
 }
