@@ -1,0 +1,23 @@
+[33mcommit a331deb723c21e08ca6bc809ab817a8e2b9bba4a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Willian <willianferraz405@gmail.com>
+Date:   Tue Feb 17 01:40:33 2026 -0300
+
+    Banco de dados h2 e a criação automatica de base de dados
+
+[33mcommit 9bf8761fcaafb2d0f0caf03606d7d0bdedc5c83d[m
+Author: Willian <willianferraz405@gmail.com>
+Date:   Thu Feb 12 02:07:19 2026 -0300
+
+    testando a primeira classe dominio, categoria
+
+[33mcommit 23002cc126200986003b492e1e80e337356576d1[m
+Author: Willian <willianferraz405@gmail.com>
+Date:   Thu Feb 12 01:28:36 2026 -0300
+
+    testando o rest
+
+[33mcommit 8fae2a288e047a3cc402ab48ee52c7a86d728fcb[m
+Author: Willian <willianferraz405@gmail.com>
+Date:   Tue Feb 10 01:41:06 2026 -0300
+
+    projeto criado
